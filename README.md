@@ -9,6 +9,7 @@ Automated log of trending GitHub repositories, deduplicated across runs.
 
 ## Daily logs
 
+- [2026-12-29](trends/2026-12-29.md)
 - [2026-12-28](trends/2026-12-28.md)
 - [2026-12-27](trends/2026-12-27.md)
 - [2026-12-26](trends/2026-12-26.md)
@@ -263,5 +264,5 @@ Automated log of trending GitHub repositories, deduplicated across runs.
 
 ## App proposals
 
-- [2026-12-28](proposals/2026-12-28.md)
+- [2026-12-29](proposals/2026-12-29.md)
 - [2026-04-22](proposals/2026-04-22.md)
